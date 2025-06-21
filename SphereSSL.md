@@ -1,10 +1,11 @@
 <p align="center">
   <img src="https://github.com/kl3mta3/SphereSSL/blob/master/Images/SphereSSL_ICON.png" alt="SphereSSL Logo" width="300"/>
+<h2 align="center">
+<b>One cert manager to rule them all, one CA to find them, one browser to bring them all, and in encryption bind them.</b>
+</h2>
 </p>
 
-<h3 align="center">
-<b>One cert manager to rule them all, one CA to find them, one browser to bring them all, and in encryption bind them.</b>
-</h3>
+
 
 
 
