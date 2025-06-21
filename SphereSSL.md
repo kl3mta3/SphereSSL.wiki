@@ -82,7 +82,7 @@
 ## Installation
 
 ### 1. **Download & Extract**
-Grab the latest release from the [Releases](https://github.com/kl3mta3/SphereSSL/releases) page and extract to your preferred directory.
+ Coming Soon but not available for Download at this time, Check back for updates. 
 
 ### 2. **Run**
 - **Desktop/Web:**  
