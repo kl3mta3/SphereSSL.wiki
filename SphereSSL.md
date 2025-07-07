@@ -88,8 +88,8 @@
 - **Desktop/Web:**  
   Double-click SphereSSL.exe.  
   Visit `http://localhost:7171/Dashboard` in your browser.
-- **Windows Service (Advanced):**  
-  Allows 24/7 background operation.
+  Or Double-click/Right-Click the tray Icon.
+
 
 ### 3. **Configure**
 - Open the dashboard, enter your details, and follow the prompts!
@@ -100,10 +100,9 @@
 
 ## Roadmap
 
-- **Multi-user dashboard** with order/user assignment & permissions.
-- **Multi Domain Requests and wildcards.
+
 - **Enterprise SaaS edition** – paid tier for companies, with team management and advanced integrations.
-- **More DNS provider APIs** (route53, GoDaddy, etc).
+- **More DNS provider APIs**.
 - **Notifications via webhook, email, and push.**
 - **Installer/Uninstaller, auto-updates,** and more.
 - **Windows Service mode:** background renewals with tray app control.
