@@ -16,11 +16,11 @@
 ## Features
 
 - **Fast, Intuitive Dashboard:** Simple “Quick Create” flow, certificate management, and helpful links.
-- **Auto & Manual DNS:** Supports automated record creation with Cloudflare, and manual entry for other providers.
+- **Auto & Manual DNS:** Supports automated record creation with 16 top providers, and manual entry for any provider.
 - **Renewal Scheduling:** Easily set up renewals, toggle auto-renew, and receive notifications.
-- **Multi-User Support:** Orders can be assigned to users for collaborative management (future roadmap).
+- **Multi-User Support:** Orders can be created per users for collaborative management.
 - **Logging & Transparency:** Real-time logs, status updates, and clear error reporting with SignalR.
-- **Runs Anywhere:** Desktop, web, or as a Windows Service. Coming soon: Enterprise SaaS!
+- **Runs Anywhere:** Desktop, web, or as a Windows Service.
 - **No Cost:** Unlimited free certificates and renewals. Donations welcome.
 
 ---
@@ -73,7 +73,7 @@
 
 ## Security & Privacy
 
-- All keys and certificates are stored **locally** unless you choose to sync/backup (future feature).
+- All keys and certificates are stored **locally** unless you choose to sync/backup.
 - Your information is never shared or uploaded—what happens on your machine, stays on your machine.
 - Supports industry best practices (Let’s Encrypt, ACME protocol).
 
@@ -101,7 +101,7 @@
 ## Roadmap
 
 
-- **Enterprise SaaS edition** – paid tier for companies, with team management and advanced integrations.
+- **Enterprise SaaS edition** – paid tier for companies, with team management and advanced integrations and multi provider per order support.
 - **More DNS provider APIs**.
 - **Notifications via webhook, email, and push.**
 - **Installer/Uninstaller, auto-updates,** and more.
