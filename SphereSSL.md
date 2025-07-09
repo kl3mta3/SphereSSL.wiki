@@ -21,7 +21,7 @@
 - **Multi-User Support:** Orders can be created per users for collaborative management.
 - **Logging & Transparency:** Real-time logs, status updates, and clear error reporting with SignalR.
 - **Runs Anywhere:** Desktop, web, or as a Windows Service.
-- **No Cost:** Unlimited free certificates and renewals. Donations welcome.
+- **No Cost:** Unlimited free certificates and renewals.
 
 ---
 
