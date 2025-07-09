@@ -101,7 +101,7 @@
 ## Roadmap
 
 
-- **Enterprise SaaS edition** – paid tier for companies, with team management and advanced integrations and multi provider per order support.
+- **Advanced Features** – Team management and advanced integrations and multi provider per order support.
 - **More DNS provider APIs**.
 - **Notifications via webhook, email, and push.**
 - **Installer/Uninstaller, auto-updates,** and more.
