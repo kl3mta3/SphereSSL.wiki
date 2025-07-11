@@ -9,7 +9,7 @@
 
 
 
-**SphereSSL** is a modern, user-friendly certificate manager for Windows, built with ASP.NET. Designed to make SSL certificate creation and renewal effortless, SphereSSL handles both manual and automated DNS challenges, supports multiple DNS providers, and puts the power of SSL in the hands of everyone—from individuals to organizations. There will never be limits on the amounts of certs you can manage or create.  
+**SphereSSL** is a modern, user-friendly certificate manager, built with ASP.NET. Designed to make SSL certificate creation and renewal effortless, SphereSSL handles both manual and automated DNS challenges, supports multiple DNS providers, and puts the power of SSL in the hands of everyone—from individuals to organizations. There will never be limits on the amounts of certs you can manage or create.  
 
 ---
 
